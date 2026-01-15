@@ -1,0 +1,1 @@
+### This script is for generating the prime numbers up to 250.
